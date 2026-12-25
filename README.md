@@ -1,8 +1,8 @@
-# 词页 Wordleaf · Android 通用版
+# 考研英语阅读｜用每天背的单词生成双语文章 · 词页
 
 每天背完一百个单词，怎么知道自己在文章里还能不能认出它们？词页把当天的词表变成一篇双语阅读，读完可以把高亮词挖空，再试着回忆一遍。
 
-**[下载 Android 安装包](https://github.com/zzz826160-byte/Wordleaf-Android/releases/latest/download/Wordleaf-Android-3.0.0.apk)**　·　[查看发行版本](https://github.com/zzz826160-byte/Wordleaf-Android/releases)
+**[下载 Android 通用版 APK](https://github.com/zzz826160-byte/Wordleaf-Android/releases/latest/download/Wordleaf-Android-3.0.0.apk)**　·　[查看发行版本](https://github.com/zzz826160-byte/Wordleaf-Android/releases)
 
 适用于 Android 8.0 及以上版本，建议使用近期版本的 Android System WebView。
 
